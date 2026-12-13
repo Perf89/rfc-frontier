@@ -18,6 +18,23 @@ An engineering team replaces an old protocol reference in a specification. Which
 
 The contract answers one precise question about bibliography coverage. Protocol conformance, errata, current best practice and the relevance of individual sections require separate review.
 
+## Verified Studionet deployment
+
+[Open the contract in GenLayer Explorer](https://explorer-studio.genlayer.com/address/0xB8AeB5739cB0948621D33Be0387471D4b77d26B2) · [Deployment transaction](https://explorer-studio.genlayer.com/tx/0x9d831af4f49a2881491ab335626ecb465c7bc506c5bff2a19f2a9138c1dd60dc)
+
+On **December 13, 2026**, the deployment and capture reached `FINALIZED` with `SUCCESS` in normal consensus mode on chain 61999. The deployed source matches [rfc_frontier.py](https://github.com/Perf89/rfc-frontier/blob/5631225ad74a8504feedef2c3b8a811a303f3138/contracts/rfc_frontier.py).
+
+| Operation | Result | Snapshot ID |
+| --- | --- | --- |
+| [Capture RFC 7230](https://explorer-studio.genlayer.com/tx/0x9f8a122a6fc575ac4a06a28dc1233165b0fe05984acaa79b8931a627fe4afd51) | Three RFCs | `42dcf13cd4b49480434454dc9a4779d3c576e7c09b774450b4b4af1db265c6fb` |
+
+The seven finalized reads included the lookup, the receipt and all five citation checks below. Try `audit` on the existing snapshot with `9110,8615`. The result identifies the missing path `7230 → 9112` and reports 8615 as an update.
+
+~~~text
+Address   0xB8AeB5739cB0948621D33Be0387471D4b77d26B2
+SHA-256   1ee014f4661a52836e7c164755cf37124140906cdcab49c755180cf9927872fb
+~~~
+
 ## Reproduce in Studio
 
 Load [rfc_frontier.py](contracts/rfc_frontier.py) with the first-line runner comment intact. Deploy with **no constructor arguments**. All method inputs are strings. Enter the bare values without surrounding quotes.
