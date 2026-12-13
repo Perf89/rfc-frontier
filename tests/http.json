@@ -1,0 +1,121 @@
+{
+  "2616": {
+    "doc_id": "RFC2616",
+    "obsoleted_by": [
+      "RFC7230",
+      "RFC7231",
+      "RFC7232",
+      "RFC7233",
+      "RFC7234",
+      "RFC7235"
+    ],
+    "obsoletes": [
+      "RFC2068"
+    ],
+    "updated_by": [
+      "RFC2817",
+      "RFC5785",
+      "RFC6266",
+      "RFC6585"
+    ]
+  },
+  "7230": {
+    "doc_id": "RFC7230",
+    "obsoleted_by": [
+      "RFC9110",
+      "RFC9112"
+    ],
+    "obsoletes": [
+      "RFC2145",
+      "RFC2616"
+    ],
+    "updated_by": [
+      "RFC8615"
+    ]
+  },
+  "7231": {
+    "doc_id": "RFC7231",
+    "obsoleted_by": [
+      "RFC9110"
+    ],
+    "obsoletes": [
+      "RFC2616"
+    ],
+    "updated_by": []
+  },
+  "7232": {
+    "doc_id": "RFC7232",
+    "obsoleted_by": [
+      "RFC9110"
+    ],
+    "obsoletes": [
+      "RFC2616"
+    ],
+    "updated_by": []
+  },
+  "7233": {
+    "doc_id": "RFC7233",
+    "obsoleted_by": [
+      "RFC9110"
+    ],
+    "obsoletes": [
+      "RFC2616"
+    ],
+    "updated_by": []
+  },
+  "7234": {
+    "doc_id": "RFC7234",
+    "obsoleted_by": [
+      "RFC9111"
+    ],
+    "obsoletes": [
+      "RFC2616"
+    ],
+    "updated_by": []
+  },
+  "7235": {
+    "doc_id": "RFC7235",
+    "obsoleted_by": [
+      "RFC9110"
+    ],
+    "obsoletes": [
+      "RFC2616",
+      "RFC2617"
+    ],
+    "updated_by": []
+  },
+  "9110": {
+    "doc_id": "RFC9110",
+    "obsoleted_by": [],
+    "obsoletes": [
+      "RFC2818",
+      "RFC7230",
+      "RFC7231",
+      "RFC7232",
+      "RFC7233",
+      "RFC7235",
+      "RFC7538",
+      "RFC7615",
+      "RFC7694"
+    ],
+    "updated_by": []
+  },
+  "9111": {
+    "doc_id": "RFC9111",
+    "obsoleted_by": [],
+    "obsoletes": [
+      "RFC7234"
+    ],
+    "updated_by": []
+  },
+  "9112": {
+    "doc_id": "RFC9112",
+    "obsoleted_by": [],
+    "obsoletes": [
+      "RFC7230"
+    ],
+    "updated_by": [
+      "RFC9931"
+    ]
+  }
+}
